@@ -13,7 +13,6 @@ Key Features
 
 - Predicts malignant vs benign tumors using patient data
 - Integrates **SHAP (SHapley Additive exPlanations)** for global feature importance
-- Integrates **LIME (Local Interpretable Model-Agnostic Explanations)** for per-prediction explanations
 - Hyperparameter tuning for optimized model performance
 - Evaluated using Precision, Recall, F1-Score, and AUC-ROC metrics
 
@@ -23,10 +22,10 @@ Tech Stack
 |----------|-------|
 | Language | Python |
 | ML Library | Scikit-learn |
-| XAI | SHAP, LIME |
+| XAI | SHAP |
 | Data Handling | Pandas, NumPy |
 | Visualization | Matplotlib, Seaborn |
-| Environment | Jupyter Notebook |
+| Environment | VS code |
 
  Model Performance
 
@@ -41,7 +40,6 @@ Tech Stack
 Traditional ML models are "black boxes" — doctors can't trust predictions they can't understand.  
 This project uses:
 - **SHAP** → Shows which features globally drive cancer risk predictions
-- **LIME** → Explains individual patient predictions in human-readable form
 
  Project Structure
 
@@ -50,22 +48,31 @@ breast-cancer-explainable-ai/
 ├── data/                  # Dataset files
 ├── notebooks/             # Jupyter notebooks
 ├── models/                # Saved ML models
-├── explainability/        # SHAP & LIME outputs
+├── explainability/        # SHAP outputs
 ├── requirements.txt       # Dependencies
 └── README.md
 
- How to Run
+
+## How to Run
 
 ```bash
 # Clone the repository
-git clone https://github.com/prakyath001/breast-cancer-explainable-ai.git
-cd breast-cancer-explainable-ai
+git clone https://github.com/HarshitPoojary011/breast-cancer-prediction-using-xai.git
 
-# Install dependencies
+# Navigate to the project folder
+cd breast-cancer-prediction-using-xai
+
+# Install Python dependencies
 pip install -r requirements.txt
 
-# Run the notebook
-jupyter notebook
+# Start the backend
+python app.py
+
+# Start the frontend (in a new terminal)
+cd Frontend
+npm install
+npm start
+```
 
  Recognition
 
@@ -76,6 +83,6 @@ jupyter notebook
 
  Author
 
-**Prakyath P Kamath**  
+**Harshit J Poojary**  
 BE — Artificial Intelligence & Machine Learning  
-[LinkedIn](https://www.linkedin.com/in/prakyath-p-kamath-86b88b25b/) | [GitHub](https://github.com/prakyath001)
+[LinkedIn](https://www.linkedin.com/in/harshit-j-poojary-46556a363/) | [GitHub](https://github.com/HarshitPoojary011)
